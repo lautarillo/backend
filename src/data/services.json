@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1",
+    "name": "Corte",
+    "description": "Corte de pelo",
+    "duration": 30,
+    "price": 800,
+    "category": "Cuidado personal",
+    "available": true
+  }
+]

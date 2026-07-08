@@ -1,0 +1,17 @@
+{
+  "name": "backend-2",
+  "version": "1.0.0",
+  "description": "Proyecto de Backend Coder I",
+  "main": "index.js --watch",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1"
+  },
+  "keywords": [],
+  "author": "Lautaro Lucero",
+  "license": "ISC",
+  "type": "module"
+}
